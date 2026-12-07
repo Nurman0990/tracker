@@ -37,5 +37,5 @@ python main.py
 
 ### 1. Клонирование репозитория
 ```bash
-git clone [https://github.com/Nurman0990/habit_tracker.git](https://github.com/Nurman0990/habit_tracker.git)
-cd habit_tracker
+git clone [https://github.com/Nurman0990/tracker.git](https://github.com/Nurman0990/tracker.git)
+cd tracker
